@@ -6,7 +6,7 @@ Our components are organized as follows:
     * (main component goes here)
     * `Footer`
 
-The following routes, defined in App, will render components between NavBar and Footer:
+The following routes, defined in App, will render component with the NavBar at the top:
 
 * `/`
    * `HomePage`
@@ -16,3 +16,13 @@ The following routes, defined in App, will render components between NavBar and 
    * `SessionForm`
 * `/browse`
    * `VideoIndex`
+* `/browse/:videoId`
+   * `videoplayer`
+* `/browse/TvShows`
+   * `tvshow`
+* `/browse/Movies`
+   * `movie`
+* `/browse/my-list`
+   * `mylist`
+
+
