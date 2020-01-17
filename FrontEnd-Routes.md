@@ -4,7 +4,6 @@ Our components are organized as follows:
   + `App`
     * `Navbar`
     * (main component goes here)
-    * `Footer`
 
 The following routes, defined in App, will render component with the NavBar at the top:
 
